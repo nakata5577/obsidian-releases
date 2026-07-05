@@ -37707,5 +37707,12 @@
     "author": "Qiu Yi Liao",
     "description": "Movable, resizable floating Markdown labels that link to note text and scroll with the document. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "liaoqiuyi681-blip/floating-text-overlay"
+  },
+  {
+    "id": "eisenhower-bases-view",
+    "name": "Eisenhower Matrix for Bases",
+    "author": "Takahiro.N",
+    "description": "Display notes from a Base as an Eisenhower matrix and drag cards to update their properties.",
+    "repo": "nakaba-lab/eisenhower-bases-view"
   }
 ]
